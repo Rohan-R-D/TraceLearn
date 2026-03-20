@@ -1,0 +1,52 @@
+﻿
+> hindsight-frontend@0.1.0 typecheck
+> tsc --noEmit
+
+app/(app)/dashboard/components/MentorInsightCard.tsx(4,32): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/dashboard/components/MentorInsightCard.tsx(5,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/dashboard/components/MentorInsightCard.tsx(6,30): error TS2307: Cannot find module '../../../../../store/userStore' or its corresponding type declarations.
+app/(app)/dashboard/components/NextProblemCard.tsx(4,56): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/dashboard/components/NextProblemCard.tsx(5,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/dashboard/components/RecentSubmissionsCard.tsx(4,29): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/dashboard/components/RecentSubmissionsCard.tsx(6,32): error TS2307: Cannot find module '../../../../../lib/api/submissions' or its corresponding type declarations.
+app/(app)/dashboard/components/RecentSubmissionsCard.tsx(7,30): error TS2307: Cannot find module '../../../../../store/userStore' or its corresponding type declarations.
+app/(app)/dashboard/components/RecentSubmissionsCard.tsx(8,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/dashboard/components/RecentSubmissionsCard.tsx(73,22): error TS7006: Parameter 'sub' implicitly has an 'any' type.
+app/(app)/dashboard/components/SkillScoresCard.tsx(4,32): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/dashboard/components/SkillScoresCard.tsx(5,30): error TS2307: Cannot find module '../../../../../store/userStore' or its corresponding type declarations.
+app/(app)/dashboard/components/SkillScoresCard.tsx(6,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/dashboard/components/SkillScoresCard.tsx(28,22): error TS18046: 'a.score' is of type 'unknown'.
+app/(app)/dashboard/components/SkillScoresCard.tsx(28,32): error TS18046: 'b.score' is of type 'unknown'.
+app/(app)/dashboard/page.tsx(4,24): error TS2307: Cannot find module '../../../../stitches.config' or its corresponding type declarations.
+app/(app)/dashboard/page.tsx(5,28): error TS2307: Cannot find module '../../../../components/ui' or its corresponding type declarations.
+app/(app)/dashboard/page.tsx(6,30): error TS2307: Cannot find module '../../../../store/userStore' or its corresponding type declarations.
+app/(app)/problems/components/FilterSidebar.tsx(4,30): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/problems/components/FilterSidebar.tsx(5,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/problems/components/ProblemTable.tsx(4,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/problems/components/ProblemTable.tsx(5,50): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/problems/page.tsx(4,24): error TS2307: Cannot find module '../../../../stitches.config' or its corresponding type declarations.
+app/(app)/roadmap/components/StageTrack.tsx(4,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/roadmap/components/TopicDrillCard.tsx(4,32): error TS2307: Cannot find module '../../../../../components/ui' or its corresponding type declarations.
+app/(app)/roadmap/components/TopicDrillCard.tsx(5,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/roadmap/page.tsx(4,24): error TS2307: Cannot find module '../../../../stitches.config' or its corresponding type declarations.
+app/(app)/roadmap/page.tsx(5,30): error TS2307: Cannot find module '../../../../store/userStore' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(5,24): error TS2307: Cannot find module '../../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(6,31): error TS2307: Cannot find module '../../../../../../components/ui' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(7,33): error TS2307: Cannot find module '../../../../../../store/sessionStore' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(8,30): error TS2307: Cannot find module '../../../../../../store/userStore' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(9,31): error TS2307: Cannot find module '../../../../../../lib/hooks/useSubmission' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(10,25): error TS2307: Cannot find module '../../../../../../types' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/EditorPane.tsx(170,46): error TS7006: Parameter 'e' implicitly has an 'any' type.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(4,24): error TS2307: Cannot find module '../../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(5,26): error TS2307: Cannot find module '../../../../../../components/ui' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(6,33): error TS2307: Cannot find module '../../../../../../store/sessionStore' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(102,40): error TS7006: Parameter 'h' implicitly has an 'any' type.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(119,30): error TS7006: Parameter 'hint' implicitly has an 'any' type.
+app/(app)/solve/[problemId]/components/MentorPanel.tsx(119,36): error TS7006: Parameter 'i' implicitly has an 'any' type.
+app/(app)/solve/[problemId]/components/ProblemPane.tsx(4,24): error TS2307: Cannot find module '../../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/ProblemPane.tsx(5,25): error TS2307: Cannot find module '../../../../../../types' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/ProblemPane.tsx(6,42): error TS2307: Cannot find module '../../../../../../components/ui' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/SubmissionDrawer.tsx(4,24): error TS2307: Cannot find module '../../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/solve/[problemId]/components/SubmissionDrawer.tsx(5,23): error TS2307: Cannot find module '../../../../../../components/ui' or its corresponding type declarations.
+app/(app)/solve/[problemId]/page.tsx(4,24): error TS2307: Cannot find module '../../../../../stitches.config' or its corresponding type declarations.
+app/(app)/solve/[problemId]/page.tsx(9,28): error TS2307: Cannot find module '../../../../../lib/api/problems' or its corresponding type declarations.

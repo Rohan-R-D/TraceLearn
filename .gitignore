@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node.js
+frontend/node_modules/
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
